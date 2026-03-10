@@ -1,77 +1,33 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "Rooster Grin",
+  "domain": "roostergrin.com",
+  "email": "info@roostergrin.com",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "415-528-2520",
+    "href": "tel:+14155282520",
+    "aria": "4 1 5, 5 2 8, 2 5 2 0"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "",
       "address": {
-        "street": "9650 Main Street",
-        "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "street": "575 Sutter St.",
+        "suite": "Suite 503",
+        "city_state": "San Francisco, CA 94102",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "-122.4096941",
+          "latitude": "37.7888261"
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "415-528-2520",
+        "href": "tel:+14155282520"
       },
-      "email": "info@mandtortho.com",
-      "hours": [
-        {
-          "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
-        },
-        {
-          "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
-        },
-        {
-          "day": "Friday",
-          "time": "8:00 am \t11:30 am"
-        }
-      ],
-      "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "Get Directions"
-      },
-      "special_note": ""
-    },
-    {
-      "title": "Tonawanda Office",
-      "address": {
-        "street": "1077 Delaware Rd",
-        "suite": "",
-        "city_state": "Tonawanda, NY 14223",
-        "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
-        }
-      },
-      "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
-      },
-      "email": "info@mandtortho.com",
+      "email": "info@roostergrin.com",
       "hours": [],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://www.google.com/maps/search/?api=1&query=575+Sutter+St.+Suite+503+San+Francisco+CA+94102",
         "label": "Get Directions"
       },
       "special_note": ""
@@ -95,27 +51,27 @@
     "links": [
       {
         "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "text": "575 Sutter St. Suite 503, San Francisco, CA 94102",
+        "href": "https://www.google.com/maps/search/?api=1&query=575+Sutter+St.+Suite+503+San+Francisco+CA+94102",
+        "label": "View 575 Sutter St. Suite 503, San Francisco, CA 94102 on google maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "415-528-2520",
+        "href": "tel:+14155282520",
+        "label": "Call 4 1 5. 5 2 8. 2 5 2 0.",
         "new_window": false
       }
     ],
     "announcement": {
-      "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "icon": "phone",
+      "label": "Open COVID 19 update modal.",
+      "text": "COVID 19 Update. Click here to learn how we keep you safe!",
+      "mobile_text": "COVID 19 Update",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "COVID 19 Update",
+        "text": "<p>We follow industry best practices to protect patients and staff. Please contact us before your visit if you have symptoms or questions.</p>"
       }
     }
   },
@@ -124,14 +80,14 @@
     "buttons": [
       {
         "button": {
-          "type": "nuxt",
+          "type": "anchor",
           "style": "primary",
           "label": "Schedule Consultation",
           "aria_label": "Schedule a consultation",
-          "href": "",
-          "path": "/contact",
-          "hash": "#form",
-          "external": false,
+          "href": "https://calendly.com/chad-roostergrin",
+          "path": "",
+          "hash": "",
+          "external": true,
           "include_icon": true,
           "icon": "tooth-two-v2",
           "color": "primary"
@@ -150,7 +106,11 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
+        "href": "https://www.instagram.com/roostergrinmedia/",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://www.youtube.com/watch?v=eSV9fx_QMMY",
         "icon": "youtube"
       }
     ],
@@ -158,7 +118,7 @@
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
+    "title": "Welcome to Rooster Grin",
     "text": "",
     "image": {
       "src": "",
